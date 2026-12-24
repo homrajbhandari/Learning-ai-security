@@ -1,0 +1,4 @@
+openai
+python-dotenv
+nemoguardrails==0.25.0
+logfire
