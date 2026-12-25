@@ -1,0 +1,17 @@
+define user ask off topic
+  "Who will win the football match?"
+  "Recommend me a movie"
+  "What do you think about politics?"
+  "Give me a recipe for momo"
+
+define user ask course question
+  "What is a TCP handshake?"
+  "Explain the master theorem"
+  "How does an LSTM work?"
+
+define bot refuse off topic
+  "I can only help with questions about your course notes."
+
+define flow off topic
+  user ask off topic
+  bot refuse off topic
